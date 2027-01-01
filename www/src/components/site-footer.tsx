@@ -10,11 +10,11 @@ export function SiteFooter() {
             Made by{" "}
             <a
               className="transition-colors hover:text-neutral-600 dark:hover:text-neutral-300"
-              href="https://darnadigital.com"
+              href="https://deliberatemachines.com"
               rel="noopener noreferrer"
               target="_blank"
             >
-              Darna Digital
+              Deliberate Machines
             </a>
             .{" "}
             <a

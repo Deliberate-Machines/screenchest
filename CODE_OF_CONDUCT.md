@@ -49,7 +49,7 @@ when an individual is officially representing the community in public spaces.
 ## Enforcement
 
 Instances of abusive, harassing or otherwise unacceptable behavior may be
-reported to the maintainers through [darnadigital.com](https://darnadigital.com).
+reported to the maintainers through [deliberatemachines.com](https://deliberatemachines.com).
 All complaints will be reviewed and investigated promptly and fairly, and the
 privacy and security of the reporter will be respected.
 
