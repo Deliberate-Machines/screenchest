@@ -12,9 +12,9 @@
 ScreenChest zooms in on your clicks, so viewers always see what you're doing.<br>
 A lightweight native Mac app with a built-in editor.
 
-[![Latest release](https://img.shields.io/github/v/release/Darna-Digital/screenchest?style=flat-square&label=release&color=111)](https://github.com/Darna-Digital/screenchest/releases/latest)
-[![Downloads](https://img.shields.io/github/downloads/Darna-Digital/screenchest/total?style=flat-square&color=111)](https://github.com/Darna-Digital/screenchest/releases)
-[![Build](https://img.shields.io/github/actions/workflow/status/Darna-Digital/screenchest/mac.yml?branch=main&style=flat-square&label=build)](https://github.com/Darna-Digital/screenchest/actions/workflows/mac.yml)
+[![Latest release](https://img.shields.io/github/v/release/Deliberate-Machines/screenchest?style=flat-square&label=release&color=111)](https://github.com/Deliberate-Machines/screenchest/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/Deliberate-Machines/screenchest/total?style=flat-square&color=111)](https://github.com/Deliberate-Machines/screenchest/releases)
+[![Build](https://img.shields.io/github/actions/workflow/status/Deliberate-Machines/screenchest/mac.yml?branch=main&style=flat-square&label=build)](https://github.com/Deliberate-Machines/screenchest/actions/workflows/mac.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-111?style=flat-square)](LICENSE)
 <br>
 [![macOS 26+](https://img.shields.io/badge/macOS-26%2B-111?style=flat-square&logo=apple&logoColor=white)](https://screenchest.com)
@@ -23,7 +23,7 @@ A lightweight native Mac app with a built-in editor.
 [![SwiftUI](https://img.shields.io/badge/SwiftUI-111?style=flat-square&logo=swift&logoColor=white)](Sources/ScreenChest)
 [![PRs welcome](https://img.shields.io/badge/PRs-welcome-111?style=flat-square)](CONTRIBUTING.md)
 
-[**Download for macOS**](https://github.com/Darna-Digital/screenchest/releases/latest) · [Website](https://screenchest.com) · [Releases](https://github.com/Darna-Digital/screenchest/releases) · [Report a bug](https://github.com/Darna-Digital/screenchest/issues/new?template=bug_report.yml) · [Request a feature](https://github.com/Darna-Digital/screenchest/issues/new?template=feature_request.yml)
+[**Download for macOS**](https://github.com/Deliberate-Machines/screenchest/releases/latest) · [Website](https://screenchest.com) · [Releases](https://github.com/Deliberate-Machines/screenchest/releases) · [Report a bug](https://github.com/Deliberate-Machines/screenchest/issues/new?template=bug_report.yml) · [Request a feature](https://github.com/Deliberate-Machines/screenchest/issues/new?template=feature_request.yml)
 
 </div>
 
@@ -115,7 +115,7 @@ to each. Pick one up right where you left it.
 ## Install
 
 1. Download the latest `ScreenChest-<version>-arm64.dmg` from
-   [**Releases**](https://github.com/Darna-Digital/screenchest/releases/latest)
+   [**Releases**](https://github.com/Deliberate-Machines/screenchest/releases/latest)
    (or from [screenchest.com](https://screenchest.com)).
 2. Open the disk image and drag **ScreenChest** into **Applications**.
 
@@ -197,5 +197,5 @@ ScreenChest is released under the [MIT License](LICENSE).
 
 <div align="center">
 <br>
-<sub>Made by <a href="https://darnadigital.com">Darna Digital</a>.</sub>
+<sub>Made by <a href="https://deliberatemachines.com">Deliberate Machines</a>.</sub>
 </div>

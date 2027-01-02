@@ -61,7 +61,7 @@ defaults write com.darnadigital.screenchest update.feedURL file:///tmp/appcast.x
 
 ## Secrets
 
-Set in **Settings → Secrets and variables → Actions** of `Darna-Digital/screenchest`:
+Set in **Settings → Secrets and variables → Actions** of `Deliberate-Machines/screenchest`:
 
 | Secret                       | What                                                |
 | ---------------------------- | --------------------------------------------------- |

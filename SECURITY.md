@@ -10,7 +10,7 @@ you're on the newest build before reporting.
 Please **do not** open a public issue for security problems.
 
 Report it privately through
-[GitHub's vulnerability reporting](https://github.com/Darna-Digital/screenchest/security/advisories/new)
+[GitHub's vulnerability reporting](https://github.com/Deliberate-Machines/screenchest/security/advisories/new)
 instead. Include:
 
 - what the issue is and what an attacker could do with it,

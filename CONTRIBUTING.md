@@ -7,10 +7,10 @@ By taking part you agree to follow the [Code of Conduct](CODE_OF_CONDUCT.md).
 
 ## Reporting bugs and requesting features
 
-- Search [existing issues](https://github.com/Darna-Digital/screenchest/issues)
+- Search [existing issues](https://github.com/Deliberate-Machines/screenchest/issues)
   first — someone may have reported it already.
-- Open a [bug report](https://github.com/Darna-Digital/screenchest/issues/new?template=bug_report.yml)
-  or a [feature request](https://github.com/Darna-Digital/screenchest/issues/new?template=feature_request.yml)
+- Open a [bug report](https://github.com/Deliberate-Machines/screenchest/issues/new?template=bug_report.yml)
+  or a [feature request](https://github.com/Deliberate-Machines/screenchest/issues/new?template=feature_request.yml)
   using the templates. For bugs, include your ScreenChest version
   (**ScreenChest → About ScreenChest**), your macOS version, your Mac model and
   the steps that reproduce it.
